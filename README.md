@@ -16,5 +16,5 @@
 - Restaurant Management System
 
 ## 📫 Contact
-- Email: santheepkrishna09.com
+- Email: santheepkrishna09gmail.com
 - LinkedIn: (https://www.linkedin.com/in/santheep-krishna-95a573276/)
